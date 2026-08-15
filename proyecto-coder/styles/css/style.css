@@ -3,26 +3,22 @@
   margin: 0;
   padding: 0;
 }
-
 a {
   text-decoration: none;
   color: #3d423c;
 }
-
-h1 {
+#top {
   display: flex;
   justify-content: center;
   color: #3d423c;
-  background-color: #d0bc87;
+  background-color: #25596d;
   font-size: 40px;
   font-family: "Quicksand", sans-serif;
   padding-top: 20px;
 }
-
 h2 {
   font-family: "Quicksand", sans-serif;
 }
-
 /*index*/
 .take-away {
   color: white;
@@ -33,7 +29,6 @@ h2 {
   padding-bottom: 10px;
   padding-top: 10px;
 }
-
 #tiendas-cercanas {
   color: white;
   background-color: #abdb25;
@@ -43,7 +38,6 @@ h2 {
   border-bottom: 3px solid;
   border-color: #3d423c;
 }
-
 #menu {
   color: white;
   background-color: #418e8e;
@@ -53,7 +47,6 @@ h2 {
   border-bottom: 3px solid;
   border-color: #3d423c;
 }
-
 .menu {
   color: white;
   background-color: #418e8e;
@@ -63,17 +56,15 @@ h2 {
   padding-bottom: 10px;
   padding-top: 10px;
 }
-
 /*contacto*/
 .subtitulos-contacto {
   font-family: "Quicksand", sans-serif;
   color: #3d423c;
-  background-color: #e0dba4;
+  background-color: #25596d;
   display: flex;
   justify-content: center;
   padding: 10px;
 }
-
 /*nosotros*/
 .titulo-nosotros {
   color: #3d423c;
@@ -82,29 +73,25 @@ h2 {
   padding-bottom: 20px;
   padding-top: 20px;
 }
-
 #h2-horario {
   color: #3d423c;
-  background-color: #e0dba4;
+  background-color: #25596d;
   display: flex;
   justify-content: center;
 }
-
 .h3-nosotros {
   font-family: "Quicksand", sans-serif;
   color: #3d423c;
-  background-color: #e0dba4;
+  background-color: #25596d;
   padding: 10px;
 }
-
 .ul-nosotros {
   color: #3d423c;
-  background-color: #e0dba4;
+  background-color: #25596d;
   padding: 20px;
   display: flex;
   justify-content: center;
 }
-
 /*nuestro-menu*/
 .h2-menu {
   font-size: 25px;
@@ -115,7 +102,6 @@ h2 {
   padding-bottom: 20px;
   padding-top: 20px;
 }
-
 /*n-establecimientos*/
 #establecimientos {
   font-family: "Quicksand", sans-serif;
@@ -125,24 +111,20 @@ h2 {
   background-color: #ccae73;
   padding: 10px;
 }
-
 #info {
   font-family: "Quicksand", sans-serif;
   margin: 10px;
 }
-
 .mapa {
   width: 100%;
 } /*form*/
 .input {
   height: 30px;
 }
-
 .asunto {
   height: 50px;
   width: 600px;
 }
-
 /*home*/
 .parrafo-home {
   font-family: "Quicksand", sans-serif;
@@ -150,26 +132,24 @@ h2 {
   padding: 20px;
   background-color: #e0dba4;
 }
-
 .h2-subtitulo {
   display: flex;
   justify-content: center;
   margin-top: 20px;
   color: #3d423c;
 }
-
 .h3-subtitulo {
   display: flex;
   justify-content: center;
   margin-top: 20px;
   color: #3d423c;
-} /*header */
+} 
 /**header**/
 header {
   width: 100%;
 }
 header nav {
-  background-color: #d0bc87;
+  background-color: #25596d;
   display: flex;
   justify-content: space-around;
   padding-top: 20px;
@@ -184,98 +164,162 @@ header nav ul li {
   padding-left: 20px;
 }
 header nav ul li a {
+ color: white;
   text-decoration: none;
 }
-
 /*imagenes*/
 #imagen {
   width: 100%;
   height: 40%;
   text-align: center;
 }
-
 .imagen-home1:hover {
   transform: scale(1.1);
   transition: 2s;
 }
-
 .imagen-home2:hover {
   transform: scale(1.1);
   transition: 2s;
 }
-
 .imagen-home1 {
-  width: 98vh;
-  height: 500px;
+  width: 50vh;
+  height: 50vh;
 }
-
 .imagen-home2 {
   width: 97.5vh;
 }
-
 #img-nosotros {
   width: 100%;
   height: 50%;
 }
-
-/*footer*/
-/**** footer ****/
+/* ========================================
+   FOOTER
+======================================== */
 footer {
-  background-color: #d0bc87;
-  border-top: 1px solid;
-  height: 100%;
-  width: 100%;
+  background-color: #25596d;
+  padding: 50px 60px 0;
 }
-footer #Copyright {
-  margin-top: 10px;
-  margin-left: 10px;
-}
-footer .logo-tiendas {
-  width: 100px;
+.footer-top {
   display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-bottom: 30px;
+}
+/* Bloque logo + contacto + redes */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+}
+.footer-brand .logo-tiendas {
+  width: 180px;
+  margin-bottom: 10px;
+}
+.footer-web,
+.footer-email {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+}
+.footer-redes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.footer-redes img {
+  width: 20px;
+  height: 20px;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+}
+/* Columnas de links */
+.footer-columna {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 160px;
+}
+.footer-columna h4 {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  margin-bottom: 6px;
+}
+.footer-columna a {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  opacity: 0.9;
+}
+.footer-columna a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+/* Botón "Volver arriba" */
+.footer-volver {
+  justify-content: flex-start;
+  min-width: auto;
 }
 footer .botton-top {
-  display: flex;
+  display: inline-flex;
   justify-content: center;
+  align-items: center;
   color: white;
   font-family: "Quicksand", sans-serif;
   text-decoration: none;
-  border: none;
+  border: 1px solid rgba(255, 255, 255, 0.4);
   border-radius: 4px;
-  padding: 10px;
-  background-color: #122f51;
+  padding: 10px 16px;
+  background-color: #25596d;
+  font-size: 14px;
+  white-space: nowrap;
 }
-
-/*enlaces*/
-/** enlaces**/
-#ancla-home1, #ancla-home2 {
-  display: flex;
-  justify-content: center;
+footer .botton-top:hover {
+  background-color: #1a3f6b;
 }
-
-.instagram, .linkedin, .facebook {
-  width: 40px;
-  height: 40px;
-  margin-left: 10px;
-  margin-right: 10px;
+/* Franja de copyright */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  background-color: #25596d;
 }
-
-.facebook {
-  margin-top: 20px;
+.footer-bottom h4 {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-weight: normal;
+  font-size: 14px;
 }
-
 /*grid*/
 .body-grid {
   display: grid;
-  grid-template-columns: 75% 0% 1fr;
-  grid-template-rows: 150px 30% 1fr 15%;
-  grid-template-areas: "header header header" "div div div" "main main main" "footer footer footer";
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto auto;
+  grid-template-areas:
+    "header"
+    "div"
+    "main"
+    "footer";
   width: 100%;
+}
+.header-grid {
+  grid-area: header;
+}
+.div-grid {
+  grid-area: div;
+  padding: 20px 0;
+}
+.main-grid {
+  grid-area: main;
+}
+.footer-grid {
+  grid-area: footer;
+}
   /** TABLET **/
-  /*****Home*****/
   /*****MOBILE*****/
   /*****Home*****/
-}
+
 @media (max-width: 1024px) {
   .body-grid .body-grid {
     display: grid;
@@ -327,24 +371,19 @@ footer .botton-top {
     margin-top: 40px;
   }
 }
-
 .header-grid {
   grid-area: header;
 }
-
 .main-grid {
   grid-area: main;
-  background-color: #1c3166;
+  background-color: #25596d;
 }
-
 .div-grid {
   grid-area: div;
 }
-
 .footer-grid {
   grid-area: footer;
 }
-
 /**GRID CONTACTO**/
 .body-grid-contacto {
   display: grid;
@@ -373,20 +412,16 @@ footer .botton-top {
     width: 200px;
   }
 }
-
 .form {
   grid-area: form;
   padding-left: 10px;
 }
-
 .header-grid-contacto {
   grid-area: header;
 }
-
 .footer-grid-contacto {
   grid-area: footer;
 }
-
 /**GRID NOSOTROS**/
 /*****MOBILE*****/
 @media (max-width: 425px) {
@@ -431,11 +466,9 @@ footer .botton-top {
 .header-grid-nosotros {
   grid-area: header;
 }
-
 .main-grid-nosotros {
   grid-area: main;
 }
-
 .ul-nosotros {
   grid-area: ul;
 }
@@ -443,7 +476,6 @@ footer .botton-top {
 .footer-grid-nosotros {
   grid-area: footer;
 }
-
 /*****MOBILE*****/
 /*****nuestro-menu*****/
 @media (max-width: 425px) {
@@ -469,5 +501,4 @@ footer .botton-top {
 .footer-grid-menu {
   grid-area: footer;
 }
-
 /*# sourceMappingURL=style.css.map */
