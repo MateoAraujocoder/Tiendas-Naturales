@@ -46,6 +46,7 @@ h2 {
   position: relative;
   z-index: 2;
 }
+
 .redirect a {
   margin: 0;
   padding: 16px 32px;
@@ -260,20 +261,21 @@ h2 {
 }
 
 .ul-nosotros ul {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    list-style: none;
-    padding: 0;
-     background-color: #25596d;
-     color: white;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  background-color: #25596d;
+  color: white;
 }
 
 .ul-nosotros li {
-    text-align: center;
+  text-align: center;
 }
+
 /*nuestro-menu*/
 .h2-menu {
   font-size: 25px;
@@ -285,6 +287,22 @@ h2 {
   padding-top: 20px;
 }
 
+.emblema-menu {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.span-grid-menu img {
+
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
 /*n-establecimientos*/
 #establecimientos {
   font-family: "Quicksand", sans-serif;
@@ -295,23 +313,16 @@ h2 {
   padding: 10px;
 }
 
-#info {
-  font-family: "Quicksand", sans-serif;
-  margin: 10px;
+.emblema-lugar {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin: 0 auto;
 }
 
 .mapa {
   width: 100%;
-}
-
-/*form*/
-.input {
-  height: 30px;
-}
-
-.asunto {
-  height: 50px;
-  width: 600px;
 }
 
 /*home*/
@@ -340,6 +351,7 @@ h2 {
 header {
   width: 100%;
 }
+
 *:has(> .nav-moderno) {
   background-color: #282828;
 }
@@ -398,6 +410,7 @@ header {
     padding: 0.5rem 0.8rem;
   }
 }
+
 /*imagenes*/
 .imagenes-tarjeta {
   display: flex;
@@ -759,7 +772,7 @@ footer .botton-top:hover {
 
 /*****MOBILE*****/
 /*****nuestro-menu*****/
-@media (max-width: 425px) {
+@media (max-width: 768px) {
   .body-grid-menu {
     display: grid;
     grid-template-columns: 100% 0fr 0fr;
@@ -771,6 +784,11 @@ footer .botton-top:hover {
   nav {
     flex-direction: column;
   }
+
+  .span-grid-menu {
+    grid-template-columns: 1fr;
+  }
+
 }
 
 .header-grid-menu {
@@ -778,7 +796,10 @@ footer .botton-top:hover {
 }
 
 .span-grid-menu {
-  grid-area: span;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  width: 100%;
 }
 
 .footer-grid-menu {
