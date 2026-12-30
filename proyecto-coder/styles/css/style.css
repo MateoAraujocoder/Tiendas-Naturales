@@ -27,7 +27,7 @@ h2 {
 /*index*/
 .take-away {
   color: white;
-  background-color: black;
+  background-color: #3d423c;
   display: flex;
   justify-content: center;
   font-family: "Quicksand", sans-serif;
@@ -35,24 +35,30 @@ h2 {
   padding-top: 10px;
 }
 
-#tiendas-cercanas {
-  color: white;
-  background-color: #abdb25;
+.redirect {
   display: flex;
   justify-content: center;
-  font-family: "Quicksand", sans-serif;
-  border-bottom: 3px solid;
-  border-color: #3d423c;
+  align-items: center;
+  margin: 0;
+  padding: 12px 0;
+  background: #282828;
+  border: none;
+  position: relative;
+  z-index: 2;
 }
-
-#menu {
-  color: white;
-  background-color: #418e8e;
-  display: flex;
-  justify-content: center;
+.redirect a {
+  margin: 0;
+  padding: 16px 32px;
+  background: white;
+  color: #111;
   font-family: "Quicksand", sans-serif;
-  border-bottom: 3px solid;
-  border-color: #3d423c;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
 
 .menu {
@@ -334,35 +340,64 @@ h2 {
 header {
   width: 100%;
 }
-
-nav {
-
-  background-color: #181818ed;
-
+*:has(> .nav-moderno) {
+  background-color: #282828;
 }
 
-header nav {
-  background-color: #181818ed;
-  display: flex;
-  justify-content: space-around;
-  padding-top: 20px;
-  padding-bottom: 10px;
+.nav-moderno {
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin: 0 auto;
+  padding: 0.4rem;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
-header nav ul li {
-  font-size: 20px;
-  font-family: "Quicksand", sans-serif;
-  list-style: none;
+.nav-moderno ul {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  padding-left: 20px;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: transparent;
 }
 
-header nav ul li a {
-  color: white;
+.nav-moderno li {
+  background: transparent;
+}
+
+.nav-moderno a {
+  display: block;
+  padding: 0.6rem 1.2rem;
+  color: #1a1a1a;
   text-decoration: none;
+  white-space: nowrap;
+  border-radius: 999px;
+  transition: background-color 0.25s;
 }
 
+.nav-moderno a:hover,
+.nav-moderno a[aria-current="page"] {
+  background: var(--color-dorado, #d4af6a);
+}
+
+.nav-moderno a:focus-visible {
+  outline: 2px solid var(--color-dorado, #d4af6a);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .nav-moderno {
+    border-radius: 24px;
+  }
+
+  .nav-moderno a {
+    padding: 0.5rem 0.8rem;
+  }
+}
 /*imagenes*/
 .imagenes-tarjeta {
   display: flex;
